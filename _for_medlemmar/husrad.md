@@ -14,7 +14,7 @@ Hus 3     Inga-Maja Nilsson Björling
 
 Hus 4     Kerstin Navander Eriksson
 
-Hus 6     Anna-Britt Ragneskog
+Hus 6     Martin Hedborg
 
 Husråden sammanträder regelbundet med föreningens styrelse. 
 
