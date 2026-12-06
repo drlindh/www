@@ -8,7 +8,7 @@ Föreningens stadgar är reviderade för att följa de senaste lagändringarna f
 
 ## Föreningens stadgar
 
-[Stadgar för Bostadsrättsföreningen Doktor Lindh]('/images/uploads/Stadgar - 716444-9758.pdf')
+[Stadgar för Bostadsrättsföreningen Doktor Lindh](/images/uploads/Stadgar - 716444-9758.pdf)
 
 ## Årsredovisning
 
